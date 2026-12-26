@@ -1,0 +1,547 @@
+/* Komponen header promosi. Teks tetap ditulis di HTML agar mudah diganti. */
+.promo-site {
+    --promo-primary: #e83a36;
+    --promo-secondary: #ffc928;
+    --promo-ink: #252018;
+    --promo-surface: #fff8e8;
+    --promo-muted: #6b6256;
+    --promo-radius: 20px;
+    --promo-content-width: 1120px;
+
+    color: var(--promo-ink);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.promo-container {
+    width: min(var(--promo-content-width), 92%);
+    margin-inline: auto;
+}
+
+/* Bar pesan singkat seperti diskon, gratis ongkir, atau info peluncuran. */
+.promo-announcement {
+    padding: 9px 16px;
+    background: var(--promo-ink);
+    color: #fff;
+    text-align: center;
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+
+.promo-announcement a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* Navigasi: gabungkan brand, link, dan tombol sesuai kebutuhan. */
+.promo-header {
+    position: relative;
+    z-index: 5;
+    background: var(--promo-surface);
+}
+
+.promo-header--minimal {
+    background: transparent;
+}
+
+.promo-header--contrast {
+    background: var(--promo-ink);
+    color: #fff;
+}
+
+.promo-header--floating {
+    width: min(var(--promo-content-width), 92%);
+    margin: 16px auto;
+    border-radius: var(--promo-radius);
+    box-shadow: 0 12px 35px rgb(37 32 24 / 12%);
+}
+
+.promo-nav {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.promo-brand {
+    color: inherit;
+    font-size: 1.4rem;
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    text-decoration: none;
+}
+
+.promo-brand__accent {
+    color: var(--promo-primary);
+}
+
+.promo-nav__links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: clamp(14px, 2.5vw, 30px);
+}
+
+.promo-nav__links a {
+    color: inherit;
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.promo-nav__links a:hover,
+.promo-nav__links a:focus-visible {
+    color: var(--promo-primary);
+}
+
+.promo-button {
+    display: inline-flex;
+    min-height: 46px;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 20px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--promo-primary);
+    color: #fff;
+    font: inherit;
+    font-weight: 800;
+    line-height: 1.2;
+    text-align: center;
+    text-decoration: none;
+    transition: transform 180ms ease, filter 180ms ease;
+}
+
+.promo-button:hover {
+    filter: brightness(0.94);
+    transform: translateY(-2px);
+}
+
+.promo-button--light {
+    background: #fff;
+    color: var(--promo-ink);
+}
+
+.promo-button--outline {
+    border: 2px solid currentColor;
+    background: transparent;
+    color: inherit;
+}
+
+/* Hero dasar: kombinasikan dengan modifier layout dan gaya di bawah. */
+.promo-hero {
+    --hero-background: var(--promo-secondary);
+    --hero-foreground: var(--promo-ink);
+
+    position: relative;
+    overflow: hidden;
+    background: var(--hero-background);
+    color: var(--hero-foreground);
+}
+
+.promo-hero__inner {
+    position: relative;
+    z-index: 1;
+    width: min(var(--promo-content-width), 92%);
+    min-height: 470px;
+    margin-inline: auto;
+    padding-block: clamp(52px, 8vw, 100px);
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(260px, 0.95fr);
+    align-items: center;
+    gap: clamp(28px, 6vw, 76px);
+}
+
+.promo-hero__content {
+    max-width: 650px;
+}
+
+.promo-hero__eyebrow {
+    display: inline-flex;
+    margin-bottom: 18px;
+    padding: 7px 13px;
+    border-radius: 999px;
+    background: var(--promo-ink);
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.promo-hero__title {
+    margin: 0;
+    font-size: clamp(2.8rem, 7vw, 6.4rem);
+    font-weight: 900;
+    letter-spacing: -0.075em;
+    line-height: 0.95;
+    text-wrap: balance;
+}
+
+.promo-hero__highlight {
+    color: var(--promo-primary);
+}
+
+.promo-hero__description {
+    max-width: 540px;
+    margin: 22px 0 28px;
+    color: inherit;
+    font-size: clamp(1rem, 1.5vw, 1.15rem);
+    line-height: 1.7;
+}
+
+.promo-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.promo-hero__visual {
+    min-height: 320px;
+    display: grid;
+    place-items: center;
+    border-radius: var(--promo-radius);
+    background: rgb(255 255 255 / 28%);
+}
+
+.promo-hero__visual img {
+    display: block;
+    width: 100%;
+    max-height: 440px;
+    object-fit: contain;
+}
+
+.promo-hero__badge {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    display: grid;
+    width: 88px;
+    aspect-ratio: 1;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--promo-primary);
+    color: #fff;
+    font-size: 0.85rem;
+    font-weight: 900;
+    text-align: center;
+    transform: rotate(9deg);
+}
+
+/* Variasi layout: pakai satu modifier layout untuk satu hero. */
+.promo-hero--centered .promo-hero__inner {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+}
+
+.promo-hero--centered .promo-hero__content,
+.promo-hero--centered .promo-hero__description {
+    margin-inline: auto;
+}
+
+.promo-hero--centered .promo-hero__actions {
+    justify-content: center;
+}
+
+.promo-hero--centered .promo-hero__visual {
+    width: min(100%, 680px);
+    min-height: 220px;
+}
+
+.promo-hero--banner .promo-hero__inner {
+    min-height: 300px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding-block: clamp(36px, 5vw, 64px);
+}
+
+.promo-hero--banner .promo-hero__title {
+    font-size: clamp(2.2rem, 5vw, 4.5rem);
+}
+
+.promo-hero--banner .promo-hero__visual {
+    width: clamp(120px, 20vw, 230px);
+    min-height: 150px;
+}
+
+.promo-hero--compact .promo-hero__inner {
+    min-height: 340px;
+    padding-block: 42px;
+}
+
+/* Variasi tampilan: bisa dikombinasikan dengan layout modifier. */
+.promo-hero--soft {
+    --hero-background: var(--promo-surface);
+}
+
+.promo-hero--dark {
+    --hero-background: var(--promo-ink);
+    --hero-foreground: #fff;
+}
+
+.promo-hero--dark .promo-hero__eyebrow {
+    background: var(--promo-secondary);
+    color: var(--promo-ink);
+}
+
+.promo-hero--gradient {
+    --hero-background: linear-gradient(120deg, var(--promo-secondary), #ffe9a3 58%, #fff8e8);
+}
+
+.promo-hero--angled::after {
+    position: absolute;
+    right: -9%;
+    bottom: -52%;
+    width: 48%;
+    aspect-ratio: 1;
+    border: 2px solid rgb(255 255 255 / 45%);
+    border-radius: 28% 72% 54% 46%;
+    content: "";
+    transform: rotate(-20deg);
+}
+
+.promo-hero--rounded {
+    border-radius: clamp(22px, 5vw, 56px);
+}
+
+@media (max-width: 760px) {
+    .promo-nav {
+        min-height: 68px;
+    }
+
+    .promo-nav__links {
+        gap: 12px;
+    }
+
+    .promo-hero__inner,
+    .promo-hero--banner .promo-hero__inner {
+        min-height: auto;
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .promo-hero__visual {
+        min-height: 240px;
+    }
+
+    .promo-hero--banner .promo-hero__visual {
+        width: 100%;
+    }
+}
+
+@media (max-width: 520px) {
+    .promo-nav {
+        flex-wrap: wrap;
+        padding-block: 14px;
+    }
+
+    .promo-nav__links {
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    .promo-nav__links a {
+        font-size: 0.85rem;
+    }
+
+    .promo-hero__title {
+        font-size: clamp(2.65rem, 13vw, 4rem);
+    }
+
+    .promo-hero__badge {
+        top: 10px;
+        right: 10px;
+        width: 70px;
+        font-size: 0.72rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .promo-button {
+        transition: none;
+    }
+}
+
+/* Pilih satu variasi header/hero, lalu kombinasikan dengan modifier promo-hero--dark,
+   promo-hero--rounded, atau promo-hero--angled bila sesuai. */
+.promo-hero--tpl-split {
+    --hero-background: var(--promo-secondary);
+}
+
+.promo-hero--tpl-centered {
+    text-align: center;
+}
+
+.promo-hero--tpl-centered .promo-hero__inner {
+    grid-template-columns: 1fr;
+    justify-items: center;
+}
+
+.promo-hero--tpl-centered .promo-hero__content,
+.promo-hero--tpl-centered .promo-hero__description {
+    margin-inline: auto;
+}
+
+.promo-hero--tpl-centered .promo-hero__actions {
+    justify-content: center;
+}
+
+.promo-hero--tpl-centered .promo-hero__visual {
+    width: min(100%, 680px);
+}
+
+.promo-hero--tpl-flash {
+    --hero-background: var(--promo-primary);
+    --hero-foreground: #fff;
+}
+
+.promo-hero--tpl-flash .promo-hero__eyebrow {
+    background: var(--promo-secondary);
+    color: var(--promo-ink);
+}
+
+.promo-hero--tpl-flash .promo-hero__highlight {
+    color: var(--promo-secondary);
+}
+
+.promo-hero--tpl-flash .promo-button {
+    background: var(--promo-ink);
+}
+
+.promo-hero--tpl-premium {
+    --hero-background: #17231d;
+    --hero-foreground: #f7f0df;
+}
+
+.promo-hero--tpl-premium .promo-hero__eyebrow {
+    border: 1px solid #c9ad6a;
+    background: transparent;
+    color: #e7ce8c;
+}
+
+.promo-hero--tpl-premium .promo-hero__highlight {
+    color: #e7ce8c;
+}
+
+.promo-hero--tpl-natural {
+    --hero-background: #e9f0e2;
+}
+
+.promo-hero--tpl-natural .promo-hero__eyebrow {
+    background: #355d43;
+}
+
+.promo-hero--tpl-natural .promo-hero__visual {
+    border-radius: 48% 48% 18px 18px;
+    background: #d3e2ca;
+}
+
+.promo-hero--tpl-gradient {
+    --hero-background: linear-gradient(125deg, #f8c943, #f28a55 55%, #de4b53);
+    --hero-foreground: #fff;
+}
+
+.promo-hero--tpl-gradient .promo-hero__highlight {
+    color: #fff3b5;
+}
+
+.promo-hero--tpl-image-left .promo-hero__visual {
+    grid-row: 1;
+}
+
+.promo-hero--tpl-image-left .promo-hero__content {
+    grid-column: 2;
+}
+
+.promo-hero--tpl-product {
+    --hero-background: #f4eee3;
+}
+
+.promo-hero--tpl-product .promo-hero__visual {
+    border: 10px solid #fff;
+    border-radius: 28px;
+    background: #fff;
+    box-shadow: 0 24px 60px rgb(37 32 24 / 14%);
+}
+
+.promo-hero--tpl-minimal {
+    --hero-background: #fff;
+}
+
+.promo-hero--tpl-minimal .promo-hero__eyebrow {
+    padding-inline: 0;
+    background: transparent;
+    color: var(--promo-primary);
+}
+
+.promo-hero--tpl-minimal .promo-hero__visual {
+    background: transparent;
+}
+
+.promo-hero--tpl-rounded {
+    margin: clamp(12px, 3vw, 36px) auto;
+    width: min(calc(100% - 24px), 1440px);
+    border-radius: clamp(24px, 5vw, 60px);
+}
+
+.promo-hero--tpl-diagonal::before {
+    position: absolute;
+    top: -45%;
+    right: -12%;
+    width: 58%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: rgb(255 255 255 / 18%);
+    content: "";
+}
+
+.promo-hero--tpl-compact .promo-hero__inner {
+    min-height: 320px;
+    padding-block: 36px;
+}
+
+.promo-hero--tpl-outline {
+    --hero-background: #fff;
+}
+
+.promo-hero--tpl-outline .promo-hero__inner {
+    margin-block: 18px;
+    outline: 2px solid var(--promo-ink);
+    outline-offset: -2px;
+    border-radius: var(--promo-radius);
+}
+
+.promo-hero--tpl-offset .promo-hero__content {
+    align-self: end;
+    padding-bottom: 28px;
+}
+
+.promo-hero--tpl-offset .promo-hero__visual {
+    align-self: start;
+    margin-top: 24px;
+}
+
+.promo-hero--tpl-badge .promo-hero__badge {
+    top: 10%;
+    right: 8%;
+    width: clamp(84px, 12vw, 140px);
+    font-size: clamp(0.85rem, 1.5vw, 1.1rem);
+}
+
+@media (max-width: 760px) {
+    .promo-hero--tpl-image-left .promo-hero__visual,
+    .promo-hero--tpl-image-left .promo-hero__content {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .promo-hero--tpl-offset .promo-hero__content,
+    .promo-hero--tpl-offset .promo-hero__visual {
+        align-self: auto;
+        margin-top: 0;
+        padding-bottom: 0;
+    }
+}

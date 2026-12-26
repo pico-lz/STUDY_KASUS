@@ -1,0 +1,349 @@
+.section-template {
+    --section-accent: #e83a36;
+    --section-ink: #252018;
+    --section-muted: #6b6256;
+    --section-surface: #fff8e8;
+    --section-width: 1120px;
+
+    padding: clamp(56px, 8vw, 100px) 0;
+    color: var(--section-ink);
+}
+
+.section-template__inner {
+    width: min(var(--section-width), 92%);
+    margin-inline: auto;
+}
+
+.section-template__heading {
+    max-width: 720px;
+    margin-bottom: 34px;
+}
+
+.section-template__eyebrow {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--section-accent);
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.section-template__title {
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 4rem);
+    font-weight: 900;
+    letter-spacing: -0.06em;
+    line-height: 1;
+    text-wrap: balance;
+}
+
+.section-template__description {
+    max-width: 620px;
+    margin: 14px 0 0;
+    color: var(--section-muted);
+    line-height: 1.7;
+}
+
+.section-template__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.section-template__card {
+    padding: clamp(20px, 3vw, 30px);
+    border: 1px solid rgb(37 32 24 / 12%);
+    border-radius: 18px;
+    background: #fff;
+}
+
+.section-template__card h3 {
+    margin: 0 0 8px;
+    font-size: 1.2rem;
+}
+
+.section-template__card p {
+    margin: 0;
+    color: var(--section-muted);
+    line-height: 1.65;
+}
+
+.section-template__icon {
+    display: grid;
+    width: 48px;
+    aspect-ratio: 1;
+    margin-bottom: 16px;
+    place-items: center;
+    border-radius: 14px;
+    background: var(--section-surface);
+    color: var(--section-accent);
+    font-size: 1.35rem;
+}
+
+.section-template__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.section-template__media img,
+.section-template__image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.section-template__list {
+    display: grid;
+    gap: 14px;
+    padding: 0;
+    list-style: none;
+}
+
+.section-template__item {
+    padding: 16px 18px;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.section-template__number {
+    color: var(--section-accent);
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 900;
+    letter-spacing: -0.06em;
+}
+
+.section-template__quote {
+    margin: 0;
+    font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+    font-weight: 700;
+    line-height: 1.45;
+}
+
+/* 15 bagian siap pakai. Tempelkan satu variasi pada elemen section. */
+.section-template--intro {
+    text-align: center;
+}
+
+.section-template--intro .section-template__heading,
+.section-template--intro .section-template__description {
+    margin-inline: auto;
+}
+
+.section-template--features {
+    background: var(--section-surface);
+}
+
+.section-template--features .section-template__card {
+    border: 0;
+    box-shadow: 0 12px 30px rgb(37 32 24 / 7%);
+}
+
+.section-template--benefits {
+    background: #f3f5ef;
+}
+
+.section-template--benefits .section-template__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.section-template--products .section-template__card {
+    padding: 0;
+    overflow: hidden;
+}
+
+.section-template--products .section-template__card > :not(.section-template__media) {
+    margin-inline: 20px;
+}
+
+.section-template--products .section-template__media {
+    height: 220px;
+    margin-bottom: 20px;
+}
+
+.section-template--stats {
+    background: var(--section-ink);
+    color: #fff;
+    text-align: center;
+}
+
+.section-template--stats .section-template__grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.section-template--stats .section-template__description {
+    color: #d2cbc0;
+}
+
+.section-template--stats .section-template__card {
+    border: 0;
+    background: transparent;
+    color: inherit;
+}
+
+.section-template--stats .section-template__card p {
+    color: #d2cbc0;
+}
+
+.section-template--testimonial {
+    background: var(--section-surface);
+}
+
+.section-template--testimonial .section-template__inner {
+    max-width: 850px;
+    text-align: center;
+}
+
+.section-template--testimonial .section-template__quote {
+    margin: 24px 0;
+}
+
+.section-template--testimonials {
+    background: #f7f5f0;
+}
+
+.section-template--pricing .section-template__card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.section-template--pricing .section-template__card--featured {
+    border: 2px solid var(--section-accent);
+    transform: translateY(-10px);
+}
+
+.section-template--comparison {
+    overflow-x: auto;
+    background: #f6f3ed;
+}
+
+.section-template--comparison table {
+    width: 100%;
+    min-width: 620px;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+.section-template--comparison th,
+.section-template--comparison td {
+    padding: 14px 18px;
+    border-bottom: 1px solid rgb(37 32 24 / 12%);
+    text-align: left;
+}
+
+.section-template--steps .section-template__grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.section-template--steps .section-template__card {
+    border-top: 3px solid var(--section-accent);
+    border-radius: 0 0 16px 16px;
+}
+
+.section-template--faq {
+    background: var(--section-surface);
+}
+
+.section-template--faq details {
+    padding: 18px 0;
+    border-bottom: 1px solid rgb(37 32 24 / 18%);
+}
+
+.section-template--faq summary {
+    cursor: pointer;
+    font-weight: 800;
+}
+
+.section-template--story .section-template__inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: clamp(28px, 6vw, 72px);
+}
+
+.section-template--story .section-template__heading {
+    margin-bottom: 0;
+}
+
+.section-template--gallery .section-template__grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-rows: 160px;
+}
+
+.section-template--gallery .section-template__media:first-child {
+    grid-row: span 2;
+}
+
+.section-template--logos {
+    padding-block: 36px;
+    background: #fff;
+}
+
+.section-template--logos .section-template__grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    align-items: center;
+    text-align: center;
+}
+
+.section-template--logos .section-template__card {
+    padding: 12px;
+    border: 0;
+    background: transparent;
+    font-weight: 800;
+}
+
+.section-template--cta {
+    background: var(--section-accent);
+    color: #fff;
+    text-align: center;
+}
+
+.section-template--cta .section-template__heading,
+.section-template--cta .section-template__description {
+    margin-inline: auto;
+}
+
+.section-template--cta .section-template__description {
+    color: rgb(255 255 255 / 85%);
+}
+
+@media (max-width: 760px) {
+    .section-template__grid,
+    .section-template--benefits .section-template__grid,
+    .section-template--steps .section-template__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .section-template--stats .section-template__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .section-template--story .section-template__inner {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    .section-template__grid,
+    .section-template--gallery .section-template__grid,
+    .section-template--logos .section-template__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-template--gallery .section-template__grid {
+        grid-auto-rows: 220px;
+    }
+
+    .section-template--gallery .section-template__media:first-child {
+        grid-row: auto;
+    }
+
+    .section-template--pricing .section-template__card--featured {
+        transform: none;
+    }
+}

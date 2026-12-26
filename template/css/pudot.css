@@ -1,0 +1,69 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #fff8f3;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.pudot-site {
+    --promo-primary: #b83268;
+    --promo-secondary: #ffd5e4;
+    --promo-ink: #321d29;
+    --promo-surface: #fff8f3;
+    --section-accent: #b83268;
+    --section-ink: #321d29;
+    --section-muted: #76616c;
+    --section-surface: #fff0f5;
+}
+
+.pudot-art {
+    display: grid;
+    min-height: 260px;
+    place-items: center;
+    border-radius: 50% 50% 22px 22px;
+    background: radial-gradient(circle at 50% 35%, #fff 0 24%, #ffd5e4 25% 60%, #f5a9c5 61%);
+    font-size: clamp(5rem, 14vw, 9rem);
+}
+
+.pudot-flavor {
+    display: grid;
+    min-height: 150px;
+    place-items: center;
+    background: #fff0f5;
+    font-size: 4rem;
+}
+
+.pudot-flavor--melon { background: #e7f4d8; }
+.pudot-flavor--orange { background: #ffebd4; }
+.pudot-flavor--mango { background: #fff0c2; }
+.pudot-flavor--grape { background: #eee4fa; }
+.pudot-flavor--lychee { background: #f9e8e8; }
+.pudot-flavor--guava { background: #ffe4dc; }
+.pudot-flavor--chocolate { background: #eee0d5; }
+
+.pudot-price {
+    margin: 14px 20px 20px;
+    color: #b83268;
+    font-size: 1.3rem;
+    font-weight: 900;
+}
+
+.pudot-flavor-name {
+    margin-top: 18px !important;
+}
+
+.pudot-note {
+    margin-top: 28px;
+    color: #76616c;
+    font-size: 0.9rem;
+}
+
+.footer-template.pudot-footer {
+    --footer-background: #321d29;
+    --footer-accent: #ffd5e4;
+}
